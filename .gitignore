@@ -1,0 +1,12 @@
+node_modules/
+
+
+.env
+
+.vscode/
+.idea/
+
+dist/
+
+build/
+config.env
