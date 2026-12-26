@@ -1,3 +1,4 @@
+const bufferModule = require('buffer'); if (!bufferModule.SlowBuffer) bufferModule.SlowBuffer = bufferModule.Buffer; // needed for Node 25+
 const dotenv = require("dotenv")
 dotenv.config({path: "./config.env"});
 const app = require('./app').server;
