@@ -1,4 +1,5 @@
 // Entry point used only on Vercel. On a computer the app still starts from server.js.
+const bufferModule = require('buffer'); if (!bufferModule.SlowBuffer) bufferModule.SlowBuffer = bufferModule.Buffer; // needed for Node 25+
 const mongoose = require("mongoose");
 const { server } = require("../app");
 
